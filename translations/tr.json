@@ -1,0 +1,74 @@
+{
+  "nav": {
+    "home": "Ana Sayfa",
+    "features": "Özellikler",
+    "showcase": "Galeri",
+    "about": "Hakkında"
+  },
+  "hero": {
+    "badge": "✨ AI Destekli Masa Oyunu Analizi",
+    "title": "Çek, Analiz Et ve AI ile Kazan",
+    "subtitle": "MoveMind, masa oyunu fotoğraflarını stratejik içgörülere ve hamle önerilerine dönüştürür. Satranç, Go ve daha fazlasını anında analiz edin.",
+    "cta": "Hemen Başla",
+    "learnMore": "Daha Fazla Bilgi"
+  },
+  "features": {
+    "title": "Güçlü Özellikler",
+    "subtitle": "Favori oyunlarınızda ustalaşın",
+    "scanning": {
+      "title": "Akıllı Tarama",
+      "description": "Gelişmiş kameramızla oyun tahtasını anında yakalayın veya galerinizden içe aktarın."
+    },
+    "extraction": {
+      "title": "Yapay Zeka Analizi",
+      "description": "Yapay zekamız tahtayı analiz eder, taşları tanır ve oyun durumunu saniyeler içinde anlar."
+    },
+    "history": {
+      "title": "Oyun Geçmişi",
+      "description": "Oyunlarınızı takip edin. Geçmiş analizleri inceleyin ve stratejinizi geliştirin."
+    },
+    "formatting": {
+      "title": "En İyi Hamle Önerileri",
+      "description": "Oyunun seyrini değiştirmek için optimal hamle önerileri ve kazanma olasılıkları alın."
+    },
+    "export": {
+      "title": "Detaylı İçgörüler",
+      "description": "Derin stratejik dökümler ve mantıklı açıklamalarla her hamlenin 'nedenini' anlayın."
+    }
+  },
+  "showcase": {
+    "title": "MoveMind'ı İş Başında Görün",
+    "subtitle": "Oyununuzu yükseltin",
+    "scan": {
+      "title": "Akıllı Yakalama",
+      "description": "Oyun tahtanızın fotoğrafını çekin. MoveMind oyun türünü ve taş pozisyonlarını algılar."
+    },
+    "detail": {
+      "title": "Stratejik Analiz",
+      "description": "En iyi hamleleri, kazanma olasılıklarını ve detaylı stratejiyi anında görün."
+    },
+    "history": {
+      "title": "Analiz Geçmişi",
+      "description": "Analiz edilen oyunlardan oluşan kişisel kütüphanenizi oluşturun ve gelişiminizi izleyin."
+    }
+  },
+  "about": {
+    "title": "MoveMind Hakkında",
+    "subtitle": "AI destekli masa oyunu stratejistiniz",
+    "description": "MoveMind, masa oyunu tutkunları için yenilikçi bir yapay zeka arkadaşıdır. İster Satranç, ister Go veya diğer strateji oyunlarını oynayın, MoveMind tahtayı anlamanıza, en iyi hamleleri bulmanıza ve daha derin stratejiler öğrenmenize yardımcı olur.",
+    "mission": "Misyonumuz, ileri düzey oyun analizini herkes için erişilebilir kılmaktır. Yeni başlayanlardan ustalara kadar, MoveMind cepteki büyük ustanızdır.",
+    "feature1": "AI destekli tahta tanıma",
+    "feature2": "Büyük usta seviyesinde analiz",
+    "feature3": "Çoklu oyun desteği",
+    "feature4": "Strateji koçu"
+  },
+  "footer": {
+    "description": "MoveMind - AI destekli masa oyunu analiz arkadaşınız",
+    "links": {
+      "privacy": "Gizlilik Politikası",
+      "terms": "Kullanım Koşulları",
+      "contact": "İletişim"
+    },
+    "copyright": "© 2025 MoveMind. Tüm hakları saklıdır."
+  }
+}

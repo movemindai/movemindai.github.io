@@ -1,0 +1,74 @@
+{
+  "nav": {
+    "home": "Home",
+    "features": "Features",
+    "showcase": "Showcase",
+    "about": "About"
+  },
+  "hero": {
+    "badge": "✨ AI-Powered Board Game Analysis",
+    "title": "Snap, Analyze, and Win with AI",
+    "subtitle": "MoveMind turns raw board game photos into strategic insights and next move suggestions. Analyze Chess, Go, and more instantly.",
+    "cta": "Get Started",
+    "learnMore": "Learn More"
+  },
+  "features": {
+    "title": "Powerful Features",
+    "subtitle": "Master your favorite board games with AI",
+    "scanning": {
+      "title": "Smart Scanning",
+      "description": "Capture the board state instantly with our advanced camera or import directly from your gallery."
+    },
+    "extraction": {
+      "title": "AI Analysis",
+      "description": "Our AI analyzes the board, identifies pieces, and understands the game state in seconds."
+    },
+    "history": {
+      "title": "Game History",
+      "description": "Keep track of your games. Review past analyses and improve your strategy over time."
+    },
+    "formatting": {
+      "title": "Best Move Suggestions",
+      "description": "Get optimal move recommendations and win probabilities to turn the tide of the game."
+    },
+    "export": {
+      "title": "Detailed Insights",
+      "description": "Understand the 'why' behind every move with deep strategic breakdowns and reasoning."
+    }
+  },
+  "showcase": {
+    "title": "See MoveMind in Action",
+    "subtitle": "Elevate your gameplay",
+    "scan": {
+      "title": "Smart Capture",
+      "description": "Snap a photo of your board game. MoveMind detects the game type and piece positions."
+    },
+    "detail": {
+      "title": "Strategic Analysis",
+      "description": "See the best moves, win probabilities, and detailed strategy instantly."
+    },
+    "history": {
+      "title": "Analysis History",
+      "description": "Build your personal library of analyzed games and track your improvement."
+    }
+  },
+  "about": {
+    "title": "About MoveMind",
+    "subtitle": "Your AI-powered board game strategist",
+    "description": "MoveMind is an innovative AI companion for board game enthusiasts. Whether you play Chess, Go, or other strategy games, MoveMind helps you understand the board, find the best moves, and learn deeper strategies.",
+    "mission": "Our mission is to make advanced game analysis accessible to everyone. From beginners to masters, MoveMind is your pocket grandmaster.",
+    "feature1": "AI-powered board recognition",
+    "feature2": "Grandmaster-level analysis",
+    "feature3": "Multi-game support",
+    "feature4": "Strategy coach"
+  },
+  "footer": {
+    "description": "MoveMind - Your AI-powered board game analysis companion",
+    "links": {
+      "privacy": "Privacy Policy",
+      "terms": "Terms of Service",
+      "contact": "Contact"
+    },
+    "copyright": "© 2025 MoveMind. All rights reserved."
+  }
+}
